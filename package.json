@@ -2,9 +2,10 @@
   "name": "custom-gpt",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "discord_bot/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node discord_bot/index.js",
+    "test": "node test.js"
   },
   "author": "",
   "license": "ISC",
@@ -12,7 +13,7 @@
     "@discordjs/builders": "^0.15.0",
     "@discordjs/rest": "^0.5.0",
     "discord-api-types": "^0.34.0",
-    "discord.js": "^13.8.0",
+    "discord.js": "^13.17.1",
     "openai": "^4.77.0"
   }
 }
